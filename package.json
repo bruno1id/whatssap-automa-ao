@@ -1,0 +1,14 @@
+{
+  "name": "vision-agente-whatsapp",
+  "version": "1.0.0",
+  "description": "Agente de IA para WhatsApp da Vision Imobiliária: atendimento, funil, follow-up e painel",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "teste": "node --no-warnings teste/teste.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
